@@ -1,5 +1,8 @@
 # One-liner
-Open social platform helping people to connect, exchange info and services based on location.
+Open Community Map is a social platform helping people to connect, exchange info and services and collaborate based on location.
+
+# Short description
+The purpose is to create a platform where users can get better understanding of the environment around them - news, needs, ideas. It provides some basic capabilities for interaction with information in selected area - post, react and comment. The platform will have integration with 3rd party services using API, extensions and embedding - it will help us grow into a hub for community based services.
 
 # Intro
 
