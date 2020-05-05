@@ -2,13 +2,15 @@
 Open Community Map is a social platform helping people and local businesses to connect, collaborate and interact based on their location.
 
 # Short description
-We want to put everything you need to know about certain place on one map - needs, local news, offers, ideas, services and much more. It won't be a mess - you get to pick what you want to see. 
+We want to put everything you need to know about certain area on one map - needs, local news, offers, ideas, services and much more. It won't be a mess - you get to pick what you want to see.
 
-You can also be more than just an observer in this - be as active as you like! - ask or answer, share news and ideas about local places and areas, help others, comment, vote and moderate. 
+You can also be more than just an observer in this - be as active as you like! - ask or answer, share news and ideas about local places and areas, help others, comment, vote and moderate.
 
-We're also not doing all this by ourselves - we recognize and need other projects and great ideas and want to work together - we're building API, extensions SDK and ability to embed our map with predefined filters and UI. 
+We're also not doing all this by ourselves - we recognize and need other projects and great ideas and want to work together - we're building API, extensions SDK and ability to embed our map with predefined filters and UI.
 
 We're Open Source and want this to be built and maintained by the community.
+
+Our purpose is to help people build new connections within the community - social, business or just finding like-minded people and overcoming the crisis together.
 
 # Intro
 
