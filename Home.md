@@ -1,5 +1,5 @@
 # One-liner
-Open Community Map is a social platform helping people and local businesses to connect, collaborate and exchange info and services based on their location.
+Open Community Map is a social platform helping people and local businesses to connect, collaborate and interact based on their location.
 
 # Short description
 We want to put everything you need to know about certain place on one map - needs, local news, offers, ideas, services and much more. It won't be a mess - you get to pick what you want to see. 
