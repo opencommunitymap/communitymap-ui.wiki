@@ -1,12 +1,27 @@
-This project is home for number of location-based local community services - moderated by the community.
+# One-liner
+Open social platform helping people to connect, exchange info and services based on location.
 
-Few of the services are built-in and more are to be pluggable.
+# Intro
 
-Existing and planned services
+With COVID-19 situation - social distancing, people mostly staying home, shrinking economy and business connections we need to find new ways to connect people and move to the next level of visibility and collaboration in the local environment and communities.
 
-- Public local chat (70% done)
-- Call for help (70% done)
-- Donation or service offer (70% done)
+# Description
+
+We believe the solution could be a location-based software platform acting as a hub for various services helping people in local communities to get better visibility, communicate and collaborate more efficiently.
+
+It’s basically an open map-like system allowing people and local (or global) businesses to participate in it using some of the services we provide. Part of them are developed by us, others - by 3rd parties thus making the platform extendable and adaptive to various environments and conditions.
+
+The platform will have a built-in or integrated reputation system based on user's activity inside the platform.
+The platform will be maintained and controlled by the community while certain actions will be available for users with special permissions and certain reputation levels.
+In future the reputation points could be exchanged for certain services or local goods.
+
+
+
+# Existing and planned services
+
+- Public local chat
+- Call for help 
+- Donation or service offer
 - Direct messages
 - Local news
 - Communication with local places, online services
