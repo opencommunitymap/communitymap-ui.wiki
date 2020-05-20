@@ -47,3 +47,7 @@ In future the reputation points could be exchanged for certain services or local
 Objects are pinned to certain locations or areas. Users can react and comment.
 
 The content will be filterable by topic and users reactions. Its intensity is also to be controlled.
+
+# External links
+
+More info and ideas are described in [this document](https://docs.google.com/document/d/1mJc9zJOD_SOBok64EUqxLGhd-xLwYc87IP7oFmd3jxc/edit#heading=h.ifjuwu2v1m6w).
